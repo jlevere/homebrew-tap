@@ -41,9 +41,9 @@ class Azvpn < Formula
   # ===== TEMPLATE FILL: replaced on every release by CI =====
   # `cargo xtask publish-formula` substitutes version + sha256 from
   # the build-macos job's outputs in release.yml.
-  version "0.2.3"
-  url "https://github.com/jlevere/azvpn/releases/download/v0.2.3/azvpn-0.2.3-aarch64-apple-darwin.tar.gz"
-  sha256 "39a7476c03f3e123984e712bab6e14099884290e56f9f839d9e2283c2375e5bf"
+  version "0.3.0"
+  url "https://github.com/jlevere/azvpn/releases/download/v0.3.0/azvpn-0.3.0-aarch64-apple-darwin.tar.gz"
+  sha256 "17c7947aaadd161dafbd57eba4531b8fba93f0cc423027de194d0fa95bcc18fa"
   depends_on arch: :arm64
   # =========================================================
 
