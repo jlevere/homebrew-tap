@@ -1,8 +1,8 @@
 class Hidpp < Formula
   desc "Configure Logitech devices without Options+"
   homepage "https://github.com/jlevere/hidpp"
-  url "https://github.com/jlevere/hidpp/archive/refs/tags/v0.6.0.tar.gz"
-  sha256 "e3fc70183343d8698c6475ef3139c261254db7c07f9c43772aabb141118514eb"
+  url "https://github.com/jlevere/hidpp/archive/refs/tags/v0.6.1.tar.gz"
+  sha256 "eec94585473a5ecbdf0b2411bccd59df8772abce6755ec010a9cb4dd0fd8e34d"
   license any_of: ["MIT", "Apache-2.0"]
 
   depends_on "rust" => :build
